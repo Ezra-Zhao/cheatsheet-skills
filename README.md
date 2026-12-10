@@ -32,6 +32,8 @@ Each skill is one `SKILL.md`: 30 (or so) real commands for one tool, every one o
 | [adobe-free-alternatives-cheatsheet](skills/adobe-free-alternatives-cheatsheet/SKILL.md) | Free/open-source replacements for Adobe apps, with install commands | [adobe-free-alternatives-cheatsheet](https://github.com/Ezra-Zhao/adobe-free-alternatives-cheatsheet) |
 | [desubscribe-cheatsheet](skills/desubscribe-cheatsheet/SKILL.md) | Swap paid SaaS for self-hosted open source, one Docker command each | [desubscribe-cheatsheet](https://github.com/Ezra-Zhao/desubscribe-cheatsheet) |
 
+| [tcpdump-cheatsheet](skills/tcpdump-cheatsheet/SKILL.md) | Capture filters that match what you meant: interfaces, -n/-nn, host/port/net filters, the VLAN trap, capture files and rotation, output depth | [tcpdump-cheatsheet](https://github.com/Ezra-Zhao/tcpdump-cheatsheet) |
+
 ## Install
 
 ### Claude Code

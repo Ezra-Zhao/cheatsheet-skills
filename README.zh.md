@@ -66,3 +66,5 @@ cp -r cheatsheet-skills/skills/* ~/.codex/skills/
 ## 许可
 
 MIT — © 2026 Guangyi Zhao。见 [LICENSE](LICENSE)。
+
+| [tcpdump-cheatsheet](skills/tcpdump-cheatsheet/SKILL.md) | 抓包过滤与读包：网卡、-n/-nn、主机/端口/网段过滤、VLAN 陷阱、抓包文件与轮转、输出深度 | [tcpdump-cheatsheet](https://github.com/Ezra-Zhao/tcpdump-cheatsheet) |
