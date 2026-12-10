@@ -34,6 +34,8 @@ Each skill is one `SKILL.md`: 30 (or so) real commands for one tool, every one o
 
 | [tcpdump-cheatsheet](skills/tcpdump-cheatsheet/SKILL.md) | Capture filters that match what you meant: interfaces, -n/-nn, host/port/net filters, the VLAN trap, capture files and rotation, output depth | [tcpdump-cheatsheet](https://github.com/Ezra-Zhao/tcpdump-cheatsheet) |
 
+| [journalctl-cheatsheet](skills/journalctl-cheatsheet/SKILL.md) | Read the journal like you mean it: boots, time windows, unit/priority/field filters, output formats, maintenance | [journalctl-cheatsheet](https://github.com/Ezra-Zhao/journalctl-cheatsheet) |
+
 ## Install
 
 ### Claude Code

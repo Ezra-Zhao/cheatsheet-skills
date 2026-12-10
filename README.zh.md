@@ -68,3 +68,5 @@ cp -r cheatsheet-skills/skills/* ~/.codex/skills/
 MIT — © 2026 Guangyi Zhao。见 [LICENSE](LICENSE)。
 
 | [tcpdump-cheatsheet](skills/tcpdump-cheatsheet/SKILL.md) | 抓包过滤与读包：网卡、-n/-nn、主机/端口/网段过滤、VLAN 陷阱、抓包文件与轮转、输出深度 | [tcpdump-cheatsheet](https://github.com/Ezra-Zhao/tcpdump-cheatsheet) |
+
+| [journalctl-cheatsheet](skills/journalctl-cheatsheet/SKILL.md) | 读 systemd 日志：启动与时间窗、单元/优先级/字段过滤、输出格式、维护 | [journalctl-cheatsheet](https://github.com/Ezra-Zhao/journalctl-cheatsheet) |
