@@ -94,9 +94,9 @@ cd claude-quickstarts/computer-use-demo
 
 之后按该目录 README 的说明填 ANTHROPIC_API_KEY、用 Docker 起服务，再用浏览器打开它给的本地页面看 agent 操作虚拟桌面。按 API 用量付费，代码本身免费。
 
-## 八、本地模型准备（Freefall / OpenSky / DeskDive 共用）
+## 八、本地模型准备（Freefall / OpenSky 共用）
 
-这三家都支持把模型放在本机跑，画面不出机器。最常见的本地运行时是 Ollama：
+这两家都支持把模型放在本机跑，画面不出机器。最常见的本地运行时是 Ollama：
 
 ```
 ollama serve
