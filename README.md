@@ -36,6 +36,8 @@ Each skill is one `SKILL.md`: 30 (or so) real commands for one tool, every one o
 
 | [journalctl-cheatsheet](skills/journalctl-cheatsheet/SKILL.md) | Read the journal like you mean it: boots, time windows, unit/priority/field filters, output formats, maintenance | [journalctl-cheatsheet](https://github.com/Ezra-Zhao/journalctl-cheatsheet) |
 
+| [computer-use-agents-cheatsheet](skills/computer-use-agents-cheatsheet/SKILL.md) | Pick and safely trial a desktop computer-use agent: Skydive vs the open-source alternatives, first-run steps, permissions, and the data-flow questions to settle first | [computer-use-agents-cheatsheet](https://github.com/Ezra-Zhao/computer-use-agents-cheatsheet) |
+
 ## Install
 
 ### Claude Code
